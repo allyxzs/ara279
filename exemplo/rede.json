@@ -1,0 +1,63 @@
+{
+  "manuscritos": [
+    {
+      "titulo": "Marés e pesca artesanal",
+      "area": "oceanografia",
+      "autores": [
+        "Lia Prado"
+      ],
+      "instituicoes": [
+        "Universidade do Litoral"
+      ],
+      "status": "em revisão aberta",
+      "metodo": "séries de maré",
+      "dados_abertos": true,
+      "codigo_aberto": true,
+      "etica_aprovada": true,
+      "conflitos_declarados": true,
+      "resumo_palavras": 220,
+      "referencias": 24,
+      "token": "token-ficticio-nao-usar-123",
+      "comentarios": []
+    },
+    {
+      "titulo": "Solo vivo",
+      "area": "agronomia",
+      "autores": [
+        "Beto Ramos"
+      ],
+      "instituicoes": [
+        "Estação Sul"
+      ],
+      "status": "pré-envio",
+      "metodo": "",
+      "dados_abertos": true,
+      "codigo_aberto": false,
+      "etica_aprovada": false,
+      "conflitos_declarados": true,
+      "resumo_palavras": 160,
+      "referencias": 9,
+      "comentarios": []
+    }
+  ],
+  "revisores": [
+    {
+      "nome": "Iris Melo",
+      "areas": [
+        "oceanografia"
+      ],
+      "instituicao": "Instituto do Mar",
+      "disponivel": true,
+      "carga": 1
+    },
+    {
+      "nome": "Sônia Terra",
+      "areas": [
+        "agronomia"
+      ],
+      "instituicao": "Instituto Agrário",
+      "disponivel": true,
+      "carga": 1
+    }
+  ]
+}
